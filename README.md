@@ -39,7 +39,7 @@
 - **Bật/tắt nhanh** bằng **Ctrl+Shift**, hoặc qua biểu tượng **V/E** ở khay hệ thống (Windows) hay thanh menu
   (macOS). **Phím tắt gán lại được**, kể cả để đổi kiểu gõ hay mở cài đặt.
 - **Cửa sổ cài đặt rõ ràng**, có bảng phím, ví dụ và ô gõ thử, giao diện sáng hoặc tối theo hệ thống.
-- **Tự cập nhật** từ trang này, có kiểm tra mã SHA-256 của file tải về (Windows; bản macOS báo khi có bản mới).
+- **Tự cập nhật** từ trang này, có kiểm tra mã SHA-256 của file tải về.
 - **Gọn nhẹ.** Bộ gõ chạy nền chưa tới 1 MB, không quảng cáo, không thu thập dữ liệu.
 
 ## Tải về
@@ -113,9 +113,11 @@ Muốn gỡ: vào **Cài đặt Windows → Ứng dụng**, tìm **NamKey** rồ
 NamKey tự kiểm tra bản mới khi khởi động và mỗi ngày một lần. Cũng có thể chọn **Kiểm tra cập nhật...** trong
 menu của biểu tượng V/E.
 
-- **Windows:** khi có bản mới, cửa sổ cập nhật hiện lên, bấm **Tải về và cập nhật** là xong.
-- **macOS:** NamKey báo có bản mới và mở trang tải về. Thoát NamKey, tải file zip mới, giải nén rồi thay
-  **NamKey.app** cũ trong thư mục Ứng dụng. Quyền Trợ năng vẫn giữ nguyên.
+Khi có bản mới, một cửa sổ nhỏ hiện lên. Bấm **Cập nhật ngay** là xong: NamKey tự tải, thay và chạy lại, không phải
+cài lại, cài đặt giữ nguyên.
+
+Trên macOS, từ bản 0.8.0 trở về trước phải làm bằng tay một lần: thoát NamKey, tải file zip mới, giải nén rồi thay
+**NamKey.app** cũ trong thư mục Ứng dụng.
 
 ## Hạn chế đã biết
 
@@ -126,7 +128,7 @@ menu của biểu tượng V/E.
 - Từ tiếng Anh trùng với âm tiết tiếng Việt có thật, nếu đứng một mình, vẫn được gõ thành tiếng Việt (`this` → thí,
   `six` → sĩ), vì đó cũng là cách gõ tiếng Việt hợp lệ. Bấm lại phím vừa làm ra dấu để về chữ thường (`thiss` → this),
   hoặc bấm Ctrl+Shift để tắt tiếng Việt, hoặc bật tuỳ chọn bấm rồi thả Ctrl để trả lại phím của một từ.
-- macOS: chỉ có bản cho máy chip Apple, chưa được Apple công chứng (notarize), chưa tự cài bản cập nhật.
+- macOS: chỉ có bản cho máy chip Apple, chưa được Apple công chứng (notarize).
 - Chưa có bản cho Linux.
 
 Góp ý hoặc báo lỗi: gửi ngay trong NamKey (**Cài đặt → Góp ý**, hoặc mục **Góp ý...** trên biểu tượng NamKey),

@@ -1,7 +1,7 @@
 NamKey - third-party software licenses
 ======================================
 
-NamKey (Windows: namkey.exe, namkey-settings.exe; macOS: NamKey.app) includes the
+NamKey (Windows: namkey.exe; macOS: NamKey.app) includes the
 open-source components listed below, each used under the license shown. The license
 texts shipped with each component follow; identical texts are printed once as [#n].
 

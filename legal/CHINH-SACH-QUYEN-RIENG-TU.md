@@ -32,7 +32,7 @@ Cập nhật:
 Mỗi lần như vậy, GitHub nhận được những thông tin mà mọi trình duyệt cũng gửi: địa chỉ IP, thời điểm, và
 tên kèm phiên bản phần mềm (`namkey/<phiên bản>`). Việc GitHub xử lý các thông tin này theo
 [Chính sách quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-Bạn có thể tắt việc tự kiểm tra trong **Cài đặt → Cập nhật → Tự kiểm tra cập nhật**.
+Bạn có thể tắt việc tự kiểm tra trong **Cài đặt → Hệ thống → Cập nhật → Tự kiểm tra cập nhật**.
 
 Góp ý (**Cài đặt → Góp ý**): chỉ gửi khi bạn bấm **Gửi**, tới máy chủ của tác giả tại `namlh.net`. Nội dung gửi
 gồm đúng những gì hiện trên trang đó:
