@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư của NamKey
 
-Có hiệu lực từ ngày 31/10/2026. Cập nhật ngày 02/11/2026 (danh sách ứng dụng, bảng gõ tắt, góp ý).
+Có hiệu lực từ ngày 31/10/2026. Cập nhật ngày 31/12/2026.
 
 Tóm tắt: **NamKey không thu thập, không lưu trữ và không gửi đi phím bấm hay dữ liệu cá nhân của bạn.**
 Không có tài khoản, không quảng cáo, không theo dõi, không gửi số liệu thống kê sử dụng. Góp ý chỉ được gửi
@@ -15,9 +15,9 @@ và không bao giờ được gửi qua mạng.
 Trên macOS, khi bật **Sửa tiếp từ cũ sau khi click** (tắt sẵn), hoặc khi phát hiện phím bị lọt, NamKey đọc vài chữ
 ngay trước con trỏ qua quyền Trợ năng để biết từ đang sửa. Các chữ này cũng chỉ giữ trong bộ nhớ như từ đang gõ.
 
-Ngoại lệ duy nhất là **chế độ dò lỗi** của bản macOS: chỉ bật khi bạn tự chạy NamKey bằng lệnh dò lỗi
+Ngoại lệ duy nhất là **chế độ dò lỗi**: chỉ bật khi bạn tự chạy NamKey bằng lệnh dò lỗi
 (theo hướng dẫn khi báo lỗi), không bao giờ tự bật. Khi đó các phím được ghi vào tệp
-`~/Library/Logs/NamKey/namkey.log` trên máy của bạn để tìm lỗi, và không được gửi đi đâu. Mở lại NamKey
+`%LOCALAPPDATA%\NamKey\namkey.log` (Windows) hoặc `~/Library/Logs/NamKey/namkey.log` (macOS) trên máy của bạn để tìm lỗi, và không được gửi đi đâu. Mở lại NamKey
 như bình thường là tắt chế độ này; bạn có thể xoá tệp đó bất cứ lúc nào.
 
 ## 2. Kết nối mạng
@@ -26,12 +26,13 @@ NamKey chỉ dùng mạng vào hai việc: **kiểm tra, tải bản cập nhậ
 
 Cập nhật:
 
-- Đọc thông tin bản phát hành mới nhất từ `api.github.com`.
-- Tải tệp cập nhật từ `github.com` (và máy chủ lưu trữ tệp của GitHub), khi bạn bấm cập nhật.
+- Đọc thông tin bản phát hành mới nhất.
+- Tải tệp cập nhật hoặc phần mở rộng, khi bạn bấm.
 
-Mỗi lần như vậy, GitHub nhận được những thông tin mà mọi trình duyệt cũng gửi: địa chỉ IP, thời điểm, và
-tên kèm phiên bản phần mềm (`namkey/<phiên bản>`). Việc GitHub xử lý các thông tin này theo
-[Chính sách quyền riêng tư của GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+Các tệp này đặt ở **một dịch vụ lưu trữ của bên thứ ba**, có máy chủ ở nước ngoài, không phải máy chủ của tác giả.
+Mỗi lần kết nối, dịch vụ đó nhận được những thông tin mà mọi trình duyệt cũng gửi: địa chỉ IP, thời điểm, và
+tên kèm phiên bản phần mềm (`namkey/<phiên bản>`), rồi xử lý theo chính sách riêng của họ. Muốn biết cụ thể là
+dịch vụ nào, hãy hỏi qua mục **Góp ý**.
 Bạn có thể tắt việc tự kiểm tra trong **Cài đặt → Hệ thống → Cập nhật → Tự kiểm tra cập nhật**.
 
 Góp ý (**Cài đặt → Góp ý**): chỉ gửi khi bạn bấm **Gửi**, tới máy chủ của tác giả tại `namlh.net`. Nội dung gửi
@@ -59,6 +60,8 @@ NamKey chỉ lưu những thứ sau, và tất cả nằm trên máy của bạn
 |---|---|---|
 | Cài đặt (kiểu gõ, phím tắt, bảng gõ tắt, ứng dụng đã dùng, mã cài đặt nếu đã gửi góp ý...) | `%APPDATA%\namkey\settings.ini` | Ghi nhớ lựa chọn của bạn |
 | Tệp gõ tắt (khi bạn bấm Xuất ra tệp) | `%APPDATA%\namkey\go-tat.txt` | Sao lưu, chép bảng gõ tắt sang máy khác |
+| Việc, giấy nhớ (nếu bật phần mở rộng Lịch và việc) | `%APPDATA%\namkey\calendar.namkey` | Hiện lịch, nhắc việc |
+| Bản sao việc, giấy nhớ, 7 ngày gần nhất có thay đổi | `%APPDATA%\namkey\calendar-backup` | Phòng khi tệp trên bị hỏng |
 | Khởi động cùng Windows (nếu bật) | Giá trị `namkey` trong `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` | Tự chạy khi đăng nhập |
 | Hiện biểu tượng ở thanh tác vụ | Giá trị `IsPromoted` trong `HKCU\Control Panel\NotifyIconSettings` (mục của NamKey) | Đưa biểu tượng ra khỏi ô `^` lần đầu chạy |
 
@@ -79,6 +82,16 @@ liệu hay nội dung bạn gõ. Bạn xoá được từng ứng dụng, hoặc
 Để báo khi có bộ gõ tiếng Việt khác đang chạy, NamKey xem tên các chương trình đang chạy trên máy (lúc khởi
 động, và khi cửa sổ cài đặt đang mở). Danh sách này chỉ dùng ngay lúc đó, không được lưu hay gửi đi. Tắt được
 trong Cài đặt → Hệ thống → Tương thích.
+
+**Phần mở rộng** (chỉ có trên Windows) chỉ được tải về và chạy khi bạn bật:
+
+- **Dán thông minh** đọc chữ bạn sao chép (clipboard) để đưa ra danh sách dán. Nó giữ nhiều nhất 30 đoạn gần
+  nhất, **chỉ trong bộ nhớ**, không ghi ra đĩa, và mất khi tắt. Nội dung được ứng dụng nguồn đánh dấu là riêng tư
+  (như của nhiều trình quản lý mật khẩu) thì bỏ qua.
+- **Lịch và việc** lưu việc và giấy nhớ bạn ghi vào các tệp trong bảng trên. Các tệp này **không mã hoá**, nên đừng
+  ghi mật khẩu vào đó. Bấm Xoá phần mở rộng thì dữ liệu này vẫn được giữ lại.
+
+Không phần nào gửi nội dung clipboard, việc hay giấy nhớ của bạn đi đâu.
 
 ## 4. Gỡ NamKey và xoá dữ liệu
 
@@ -102,9 +115,8 @@ NamKey không thu thập dữ liệu của bất kỳ ai, kể cả trẻ em. G�
 ## 6. Thay đổi chính sách
 
 Nếu cách NamKey xử lý dữ liệu thay đổi, chính sách này sẽ được cập nhật trước khi bản mới được phát
-hành. Bản mới nhất có trong ứng dụng (**Cài đặt → Pháp lý**) và tại github.com/luu2nam/namkey.
+hành. Bản mới nhất có trong ứng dụng (**Cài đặt → Pháp lý**).
 
 ## 7. Liên hệ
 
-Câu hỏi về quyền riêng tư: gửi trong Cài đặt → Góp ý, liên hệ qua namlh.net, hoặc tạo issue tại
-github.com/luu2nam/namkey/issues.
+Câu hỏi về quyền riêng tư: gửi trong Cài đặt → Góp ý, hoặc liên hệ qua namlh.net.

@@ -38,4 +38,4 @@ tác giả của chúng, theo giấy phép riêng của từng thành phần. Xe
 ## Báo vi phạm
 
 Nếu bạn cho rằng NamKey vi phạm quyền của bạn, hoặc phát hiện bản giả mạo NamKey, hãy báo qua
-github.com/luu2nam/namkey/issues hoặc namlh.net.
+namlh.net hoặc mục **Góp ý** trong ứng dụng.

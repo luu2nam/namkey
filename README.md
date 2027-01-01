@@ -38,9 +38,11 @@
 - **Gửi từng phím** cho ứng dụng hay mất chữ, lặp chữ khi thêm dấu (terminal...), chọn riêng từng ứng dụng.
 - **Bật/tắt nhanh** bằng **Ctrl+Shift**, hoặc qua biểu tượng **V/E** ở khay hệ thống (Windows) hay thanh menu
   (macOS). **Phím tắt gán lại được**, kể cả để đổi kiểu gõ hay mở cài đặt.
+- **Phần mở rộng cho Windows, tải khi cần:** **Lịch và việc** (lịch âm dương, xem chi tiết ngày, ghi việc, nhắc việc) và
+  **Dán thông minh** (chọn lại các đoạn vừa sao chép). Bật ở **Cài đặt → Mở rộng**. Ô nhỏ trên màn hình nền để mở nhanh, tắt được.
 - **Cửa sổ cài đặt rõ ràng**, có bảng phím, ví dụ và ô gõ thử, giao diện sáng hoặc tối theo hệ thống.
 - **Tự cập nhật** từ trang này, có kiểm tra mã SHA-256 của file tải về.
-- **Gọn nhẹ.** Bộ gõ chạy nền chưa tới 1 MB, không quảng cáo, không thu thập dữ liệu.
+- **Gọn nhẹ.** Bộ gõ chạy nền chỉ vài MB, không quảng cáo, không thu thập dữ liệu.
 
 ## Tải về
 
@@ -66,7 +68,7 @@ này, cửa sổ cài đặt đã nằm sẵn bên trong.
 Muốn gỡ: vào **Cài đặt Windows → Ứng dụng**, tìm **NamKey** rồi chọn **Gỡ cài đặt**.
 
 > **Lưu ý**
-> - NamKey chưa được ký số. Lần đầu chạy, Windows SmartScreen có thể cảnh báo: bấm **More info → Run anyway**.
+> - Chữ ký số của NamKey là tự ký (tên Lưu Hải Nam), Windows chưa coi là nhà phát hành đã xác minh. Lần đầu chạy, Windows SmartScreen có thể cảnh báo: bấm **More info → Run anyway**.
 >   Một số phần mềm diệt virus có thể nghi ngờ, vì bộ gõ nào cũng phải đọc phím bấm để thêm dấu.
 > - Nếu máy đang có bộ gõ khác (chẳng hạn UniKey), hãy tắt nó hoặc chuyển nó sang chế độ tiếng Anh.
 >   Nếu không, chữ sẽ bị thêm dấu hai lần và phím Ctrl+Shift bị tranh nhau.
@@ -92,8 +94,8 @@ Muốn gỡ: vào **Cài đặt Windows → Ứng dụng**, tìm **NamKey** rồ
 | **Ctrl+Shift** (bấm rồi thả, không kèm phím khác) | Bật/tắt tiếng Việt |
 | Windows: click trái biểu tượng ở khay | Bật/tắt tiếng Việt |
 | Windows: nháy đúp biểu tượng ở khay | Mở cửa sổ cài đặt |
-| Windows: click phải biểu tượng ở khay | Chọn Tiếng Việt/Tiếng Anh, Kiểu gõ, Bảng mã, Cài đặt, Kiểm tra cập nhật, Thoát |
-| macOS: bấm biểu tượng trên thanh menu | Chọn Tiếng Việt/Tiếng Anh, Kiểu gõ, Bảng mã, Cài đặt, Kiểm tra cập nhật, Thoát |
+| Windows: click phải biểu tượng ở khay | Chọn Tiếng Việt/Tiếng Anh, Kiểu gõ, Bảng mã, Cài đặt, Thoát |
+| macOS: bấm biểu tượng trên thanh menu | Chọn Tiếng Việt/Tiếng Anh, Kiểu gõ, Bảng mã, Cài đặt, Thoát |
 
 ### Bảng phím
 
@@ -110,10 +112,9 @@ Muốn gỡ: vào **Cài đặt Windows → Ứng dụng**, tìm **NamKey** rồ
 
 ## Cập nhật
 
-NamKey tự kiểm tra bản mới khi khởi động và mỗi ngày một lần. Cũng có thể chọn **Kiểm tra cập nhật...** trong
-menu của biểu tượng V/E.
+NamKey tự kiểm tra bản mới khi khởi động và mỗi ngày một lần. Cũng có thể tự kiểm tra ở **Cài đặt → Hệ thống → Cập nhật**.
 
-Khi có bản mới, một cửa sổ nhỏ hiện lên. Bấm **Cập nhật ngay** là xong: NamKey tự tải, thay và chạy lại, không phải
+Khi có bản mới, một ô nhỏ hiện lên. Bấm **Cập nhật** là xong: NamKey tự tải, thay và chạy lại, không phải
 cài lại, cài đặt giữ nguyên.
 
 Trên macOS, từ bản 0.8.0 trở về trước phải làm bằng tay một lần: thoát NamKey, tải file zip mới, giải nén rồi thay
@@ -131,7 +132,7 @@ Trên macOS, từ bản 0.8.0 trở về trước phải làm bằng tay một l
 - macOS: chỉ có bản cho máy chip Apple, chưa được Apple công chứng (notarize).
 - Chưa có bản cho Linux.
 
-Góp ý hoặc báo lỗi: gửi ngay trong NamKey (**Cài đặt → Góp ý**, hoặc mục **Góp ý...** trên biểu tượng NamKey),
+Góp ý hoặc báo lỗi: gửi ngay trong NamKey (**Cài đặt → Góp ý**),
 hoặc tạo [issue](https://github.com/luu2nam/namkey/issues) tại đây.
 
 ## Pháp lý

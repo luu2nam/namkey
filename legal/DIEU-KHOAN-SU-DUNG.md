@@ -3,7 +3,7 @@
 Có hiệu lực từ ngày 31/10/2026.
 
 NamKey là bộ gõ tiếng Việt miễn phí, mã nguồn đóng, do Lưu Hải Nam phát triển và phát hành tại
-namlh.net/namkey và github.com/luu2nam/namkey. Khi tải về, cài đặt hoặc sử dụng NamKey, bạn đồng ý
+namlh.net/namkey. Khi tải về, cài đặt hoặc sử dụng NamKey, bạn đồng ý
 với các điều khoản dưới đây.
 
 ## 1. Quyền sử dụng
@@ -28,13 +28,13 @@ của Windows, hoặc quyền Trợ năng trên macOS), rồi gửi lại chữ 
 - Việc xử lý phím diễn ra **hoàn toàn trên máy của bạn**. NamKey không lưu lại, không ghi nhật ký và không
   gửi phím bấm của bạn đi bất cứ đâu. Chi tiết xem văn bản **Chính sách quyền riêng tư**.
 - Vì đọc phím bấm, NamKey có thể bị một số phần mềm diệt virus, Windows SmartScreen hoặc Gatekeeper của macOS
-  cảnh báo, nhất là khi chưa được ký số. Chỉ tải NamKey từ các nguồn chính thức nêu trên.
+  cảnh báo, nhất là khi chữ ký số chỉ là tự ký. Chỉ tải NamKey từ các nguồn chính thức nêu trên.
 - Không nên chạy cùng lúc hai bộ gõ tiếng Việt. Chữ có thể bị thêm dấu hai lần, và phím tắt có thể bị
   tranh nhau.
 
 ## 3. Cập nhật tự động
 
-NamKey có thể tự kiểm tra và cài bản mới từ trang phát hành chính thức trên GitHub. Mọi file tải về đều
+NamKey có thể tự kiểm tra và cài bản mới từ nơi phát hành chính thức của NamKey. Mọi file tải về đều
 được kiểm tra mã SHA-256 trước khi cài. Bạn có thể tắt tính năng tự kiểm tra trong **Cài đặt → Cập nhật**.
 
 ## 4. Trách nhiệm của người dùng
@@ -64,7 +64,7 @@ riêng. Danh sách và toàn văn giấy phép có trong văn bản **Thông bá
 ## 8. Thay đổi điều khoản
 
 Điều khoản có thể được cập nhật cùng các phiên bản mới của NamKey. Bản mới nhất luôn có trong ứng dụng
-(**Cài đặt → Pháp lý**) và tại github.com/luu2nam/namkey. Việc tiếp tục sử dụng NamKey sau khi điều
+(**Cài đặt → Pháp lý**). Việc tiếp tục sử dụng NamKey sau khi điều
 khoản thay đổi nghĩa là bạn chấp nhận điều khoản mới.
 
 ## 9. Luật áp dụng
@@ -73,5 +73,4 @@ Các điều khoản này được điều chỉnh theo pháp luật nước C�
 
 ## 10. Liên hệ
 
-Góp ý, báo lỗi hoặc thắc mắc: gửi trong NamKey (Cài đặt → Góp ý), liên hệ qua namlh.net, hoặc tạo issue tại
-github.com/luu2nam/namkey/issues.
+Góp ý, báo lỗi hoặc thắc mắc: gửi trong NamKey (Cài đặt → Góp ý), hoặc liên hệ qua namlh.net.
